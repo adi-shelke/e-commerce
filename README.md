@@ -1,8 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛍️ ShopEase - Modern E-Commerce Platform
 
-## Getting Started
+A full-stack e-commerce platform built with **Next.js 14+**, **TypeScript**, **Prisma**, **Tailwind CSS**, and **Razorpay**. Features a modern UI with smooth animations, comprehensive product management, secure payments, and an admin dashboard.
 
-First, run the development server:
+## ✨ Features
+
+- 🛒 Complete e-commerce functionality (Products, Cart, Checkout, Orders)
+- 💳 Razorpay payment integration (UPI, Cards, Net Banking)
+- 🔐 NextAuth.js authentication (Email/Password + Google OAuth)
+- 📧 Email notifications (Order confirmations, Welcome emails)
+- 🎨 Modern UI with Framer Motion animations
+- 🌓 Dark/Light theme support
+- 📱 Fully responsive design
+- 🔍 Advanced product filtering and search
+- 👤 User dashboard with order history
+- 👨‍💼 Admin dashboard for product & order management
+- 📊 SEO optimized with metadata API
+- ⚡ Built with Next.js 14+ App Router
+- 🎯 TypeScript for type safety
+- 💅 Tailwind CSS 4 for styling
+
+## 🚀 Quick Start
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js 18+
+- PostgreSQL database (Supabase/Neon account)
+- Razorpay account
+- Resend account (for emails)
+
+### Installation
+
+1. **Install dependencies:**
+
+```bash
+npm install
+```
+
+2. **Setup environment variables:**
+   Create a `.env` file based on `.env.example`:
+
+```env
+DATABASE_URL="your-database-url"
+NEXTAUTH_SECRET="generate-with-openssl-rand-base64-32"
+NEXT_PUBLIC_RAZORPAY_KEY_ID="your-razorpay-key"
+RAZORPAY_KEY_SECRET="your-razorpay-secret"
+RESEND_API_KEY="your-resend-key"
+```
+
+3. **Setup database:**
+
+```bash
+npx prisma generate
+npx prisma migrate dev --name init
+npm run seed
+```
+
+4. **Run development server:**
 
 ```bash
 npm run dev
